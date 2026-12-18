@@ -41,6 +41,29 @@ startup
 
     var registry = new System.Collections.Generic.Dictionary<string, string[]>(System.StringComparer.Ordinal);
     registry.Add("BP_BtlUnitAI_401bellmoder_C", new string[] { "Belmodar", "MainStoryBoss", "main_story_bosses", "Dng_01Gra_40_PL" });
+	registry.Add("BP_BtlUnitAI_159HellsHarley_C", new string[] { "Hell's Rider", "MainStoryBoss", "main_story_bosses", "Dng_01Gra_42_PL" });
+    registry.Add("BP_BtlUnitAI_2004HangarZouen_C", new string[] { "The Hunger", "MainStoryBoss", "main_story_bosses", "Dng_03Kol_40_PL" });
+	registry.Add("BP_BtlUnitAI_451Siren_C", new string[] { "Siren", "MainStoryBoss", "main_story_bosses", "Dng_02Lan_40_PL" });
+	registry.Add("BP_BtlUnitAI_440Liquid_Thunder_C", new string[] { "Liquid Thunder", "MainStoryBoss", "main_story_bosses", "Dng_04Dir_40_PL" });
+	registry.Add("BP_BtlUnitAI_447MotherBomb_C", new string[] { "Mom Bomb", "MainStoryBoss", "main_story_bosses", "Town_04Dir_20_PL" });
+	registry.Add("BP_BtlUnitAI_409_HeavensVeritas_C", new string[] { "Aether", "MainStoryBoss", "main_story_bosses", "Dng_04Dir_42_PL" });
+	registry.Add("BP_BtlUnitAI_2013Worm_C", new string[] { "Wave Lopros", "MainStoryBoss", "main_story_bosses", "Dng_05Old_40_PL" });
+	registry.Add("BP_BtlUnitAI_2012WaterDragon_C", new string[] { "Water Dragon", "MainStoryBoss", "main_story_bosses", "Dng_05Old_41_PL" });
+	registry.Add("BP_BtlUnitAI_459Leviathan_C", new string[] { "Leviathan", "MainStoryBoss", "main_story_bosses", "Town_05Old_23_PL" });
+	registry.Add("BP_BtlUnitAI_411Suika_C", new string[] { "Alluvion", "MainStoryBoss", "main_story_bosses", "Dng_05Old_44_PL" });
+	registry.Add("BP_BtlUnitAI_413Gouka_C", new string[] { "Ignis", "MainStoryBoss", "main_story_bosses", "Dng_06Zol_41_PL" });
+	registry.Add("BP_BtlUnitAI_426Sozhe_C", new string[] { "Emperor of Zoldaad", "MainStoryBoss", "main_story_bosses", "Dng_06Zol_44_PL" });
+	registry.Add("BP_BtlUnitAI_415Lazarov_C", new string[] { "Lazarov", "MainStoryBoss", "main_story_bosses", "Event_00Eve_95_PL" });
+	registry.Add("BP_BtlUnitAI_305SlagCrawler_C", new string[] { "Slagworm", "MainStoryBoss", "main_story_bosses", "Event_00Eve_108_PL" });
+	registry.Add("BP_BtlUnitAI_428Byblos_C", new string[] { "Byblos", "MainStoryBoss", "main_story_bosses", "Dng_07Mys_42_PL" });
+	registry.Add("BP_BtlUnitAI_416DarkFina_C", new string[] { "Dark Fina", "MainStoryBoss", "main_story_bosses", "Event_00Eve_87_PL" });
+	registry.Add("BP_BtlUnitAI_421Oudo_C", new string[] { "Tellus", "MainStoryBoss", "main_story_bosses", "Dng_07Mys_43_PL" });
+	registry.Add("BP_BtlUnitAI_417Kouki_C", new string[] { "Lux", "MainStoryBoss", "main_story_bosses", "Dng_08Gro_41_PL" });
+	registry.Add("BP_BtlUnitAI_418DarkElf_C", new string[] { "Elfridt", "MainStoryBoss", "main_story_bosses", "Dng_08Gro_42_PL" });
+	registry.Add("BP_BtlUnitAI_448ArchaeoAvis_C", new string[] { "ArchaeoAvis", "MainStoryBoss", "main_story_bosses", "Dng_08Gro_43_PL" });
+	registry.Add("BP_BtlUnitAI_446FatherBomb_C", new string[] { "Dad bomb", "MainStoryBoss", "main_story_bosses", "Dng_08Gro_43_PL" });
+	
+
     vars.encounterRegistry = registry;
 }
 
